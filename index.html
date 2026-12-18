@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="MAX — assistente pessoal para Android">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>MAX — Assistente</title>
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brand"><div class="orb"><span></span></div><div><h1>MAX</h1><p>ASSISTENTE PESSOAL</p></div></div>
+      <div class="status"><i></i> <span id="statusText">SISTEMA LOCAL</span></div>
+    </header>
+    <section class="hero">
+      <div class="ring ring1"></div><div class="ring ring2"></div>
+      <div class="core"><span>MAX</span></div>
+      <p id="presence">Olá. Estou pronto para começar.</p>
+    </section>
+    <section class="panel">
+      <div class="panelHead"><h2>CONVERSA</h2><button id="clearBtn" class="textBtn">Limpar</button></div>
+      <div id="messages" class="messages" aria-live="polite">
+        <article class="msg max"><b>MAX</b><p>Olá! Sou o MAX. Nesta primeira versão posso conversar por texto, falar em voz alta, guardar memórias neste aparelho e ajudar com comandos simples.</p></article>
+      </div>
+      <div class="composer">
+        <button id="micBtn" class="round" aria-label="Falar">🎙</button>
+        <input id="messageInput" type="text" placeholder="Fale ou digite um comando..." autocomplete="off">
+        <button id="sendBtn" class="send" aria-label="Enviar">➤</button>
+      </div>
+      <p class="hint" id="voiceHint">Toque no microfone para falar. O reconhecimento depende do navegador.</p>
+    </section>
+    <section class="tiles">
+      <button class="tile" data-command="Que coisas você consegue fazer?"><span>✦</span><b>Capacidades</b><small>Ver comandos</small></button>
+      <button class="tile" data-command="Lembre-se: meu assistente se chama MAX e fala português."><span>▤</span><b>Memória</b><small>Guardar informação</small></button>
+      <button class="tile" data-command="Mostre meu status"><span>⌁</span><b>Status</b><small>Ver sistema</small></button>
+    </section>
+    <section class="panel memoryPanel">
+      <div class="panelHead"><h2>MEMÓRIA LOCAL</h2><span id="memoryCount">0 itens</span></div>
+      <div id="memoryList" class="memoryList"><p class="empty">Ainda não há memórias salvas.</p></div>
+    </section>
+    <footer>MAX v0.1 · Seus dados ficam neste navegador.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

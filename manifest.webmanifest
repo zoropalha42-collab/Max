@@ -1,0 +1,11 @@
+{
+  "name": "MAX — Assistente Pessoal",
+  "short_name": "MAX",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#06101d",
+  "theme_color": "#07111f",
+  "lang": "pt-BR",
+  "description": "Assistente pessoal MAX para Android",
+  "icons": []
+}

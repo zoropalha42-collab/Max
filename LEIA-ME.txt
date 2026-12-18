@@ -1,0 +1,23 @@
+MAX — PRIMEIRA BASE PWA (v0.1)
+================================
+
+O que já funciona:
+- Interface adaptada para celular.
+- Conversa local simples (ainda sem modelo de IA conectado).
+- Fala em português usando a síntese de voz do navegador.
+- Reconhecimento de voz quando o navegador oferece suporte.
+- Memórias e histórico salvos no armazenamento local do navegador.
+- Estrutura PWA com suporte offline depois da primeira abertura por HTTPS.
+
+IMPORTANTE:
+Esta versão NÃO tem acesso irrestrito ao Android, não fica executando tarefas sozinho em segundo plano e ainda não está conectada a um modelo de IA. Uma PWA funciona dentro das permissões do navegador. O controle de outros aplicativos exigirá integração Android nativa e permissões específicas, por exemplo com MacroDroid/serviços de acessibilidade.
+
+COMO TESTAR PELO CELULAR:
+1. Extraia o ZIP.
+2. Publique os arquivos em um serviço de hospedagem estática que forneça HTTPS.
+3. Abra o endereço publicado no Chrome do Android.
+4. No menu do Chrome, escolha "Adicionar à tela inicial" ou "Instalar app", se aparecer.
+5. Permita o microfone quando quiser testar a fala. A disponibilidade do reconhecimento de voz depende do Chrome/dispositivo.
+
+PRÓXIMA ETAPA:
+Conectar o MAX a um modelo de IA por um servidor intermediário seguro. Não coloque chaves secretas de API dentro do app ou em arquivos públicos. Depois vamos integrar automações Android com permissões explícitas e ações limitadas.
